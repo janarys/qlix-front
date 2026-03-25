@@ -1,0 +1,17 @@
+.container {
+  width: 320px;
+  position: fixed;
+  top: 20px;
+  border: var(--block-b);
+  padding: 20px;
+  border-radius: 8px;
+  color: white;
+}
+
+.error {
+  background-color: var(--red);
+}
+
+.warning {
+  background-color: var(--yellow);
+}

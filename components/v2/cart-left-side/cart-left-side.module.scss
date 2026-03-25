@@ -1,0 +1,48 @@
+.container {
+    display: flex;
+    flex: 2;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.list {
+    border: var(--border);
+    border-radius: var(--border-radius);
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    border-bottom: var(--border);
+    padding: 1rem;
+
+    & span {
+        cursor: pointer;
+    }
+
+    & span:last-child {
+        color: var(--red);
+    }
+
+    label {
+        margin: 0 !important;
+    }
+}
+
+.items {
+    display: flex;
+    flex-direction: column;
+}
+
+.additional {
+    display: flex;
+    gap: 2rem;
+
+    @media (width < 431px) {
+        flex-direction: column;
+    }
+}

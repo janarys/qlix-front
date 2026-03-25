@@ -1,0 +1,69 @@
+.root {
+    position: fixed;
+    top: 142px;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    z-index: 99;
+    background: rgba(10, 26, 56, 0.4);
+    overflow-y: scroll;
+
+    @media (width < 880px) {
+        top: 93px;
+    }
+}
+
+.card {
+    background-color: var(--light);
+    border-radius: var(--border-radius);
+    display: flex;
+    justify-content: center;
+    max-width: 340px;
+    min-height: 340px;
+    width: 100%;
+    margin-top: 1rem;
+    max-height: 600px;
+}
+
+.links {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    overflow-y: auto;
+}
+
+.active {
+    background-color: #f6f6f6;
+
+    svg {
+        stroke: var(--accent-hover) !important;
+    }
+}
+
+
+.link {
+    display: flex;
+    text-align: left;
+    justify-content: space-between;
+    font-size: .875rem;
+    color: var(--dark);
+    padding: 1rem;
+    gap: .5rem;
+
+    &:hover {
+        background-color: #f6f6f6;
+
+        svg {
+            stroke: var(--accent-hover);
+        }
+    }
+}
+
+.icon {
+    svg {
+        width: 5px;
+        height: 11px;
+        flex-shrink: 0;
+        stroke: #CCCCCC;
+    }
+}

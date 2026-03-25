@@ -1,0 +1,51 @@
+.table {
+  width: 100%;
+  border-spacing: 0cap;
+  border: 1px solid #d9d9d9;
+  border-radius: 8px;
+
+  svg {
+    fill: none;
+  }
+
+  thead {
+    background-color: #fafafa;
+
+    th {
+      padding: 15px 18px;
+      color: #676767;
+      font-size: 12px;
+      font-weight: 400;
+      border-bottom: 1px solid #d9d9d9;
+    }
+
+    th:first-child {
+      border-top-left-radius: 8px;
+    }
+
+    th:last-child {
+      border-top-right-radius: 8px;
+    }
+  }
+
+  tbody {
+    th {
+      border-bottom: 1px solid #d9d9d9;
+      padding: 15px 18px;
+      color: #000000;
+      font-size: 12px;
+      font-weight: 400;
+    }
+
+    tr:last-child {
+      th {
+        border: none;
+      }
+    }
+  }
+}
+
+.img {
+  width: 30px;
+  height: 30px;
+}

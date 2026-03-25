@@ -1,0 +1,6 @@
+.button:disabled {
+  background: var(--el-dis-bg);
+  border-color: var(--el-dis-bg);
+  color: var(--el-dis-c);
+  pointer-events: none;
+}

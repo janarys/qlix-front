@@ -1,0 +1,6 @@
+export const Orders = (props: any) => <svg width="26" height="26" stroke="currentColor" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg" {...props}>
+    <path d="M17.875 10.183L8.125 4.56055" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M22.75 17.3324V8.66575C22.7496 8.28579 22.6493 7.91262 22.4592 7.58367C22.269 7.25472 21.9957 6.98156 21.6667 6.79158L14.0833 2.45825C13.754 2.26808 13.3803 2.16797 13 2.16797C12.6197 2.16797 12.246 2.26808 11.9167 2.45825L4.33333 6.79158C4.00428 6.98156 3.73098 7.25472 3.54083 7.58367C3.35069 7.91262 3.25039 8.28579 3.25 8.66575V17.3324C3.25039 17.7124 3.35069 18.0855 3.54083 18.4145C3.73098 18.7434 4.00428 19.0166 4.33333 19.2066L11.9167 23.5399C12.246 23.7301 12.6197 23.8302 13 23.8302C13.3803 23.8302 13.754 23.7301 14.0833 23.5399L21.6667 19.2066C21.9957 19.0166 22.269 18.7434 22.4592 18.4145C22.6493 18.0855 22.7496 17.7124 22.75 17.3324Z" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M3.54297 7.53906L13.0005 13.0099L22.458 7.53906" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round" />
+    <path d="M13 23.92V13" stroke="currentColor" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round" />
+</svg>

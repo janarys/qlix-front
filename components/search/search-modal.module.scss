@@ -1,0 +1,39 @@
+.wrapper {
+  position: fixed;
+  top: 142px;
+  align-items: flex-start;
+  background: rgba(10, 26, 56, 0.4);
+  z-index: 2;
+  left: 0;
+  right: 0;
+  height: 100vh;
+
+  @media (width < 1025px) {
+    top: 72px;
+  }
+}
+
+.container {
+  margin-top: 22px;
+  margin: 0 auto;
+  padding: 0 var(--container-offset);
+  max-width: var(--container-width);
+}
+
+.searchWrapper {
+  max-height: 70%;
+  height: 100%;
+  background-color: white;
+  overflow-y: auto;
+
+  @media (width < 1025px) {
+    max-height: none;
+    height: calc(100% - 139px);
+  }
+}
+
+.close {
+  padding: 12px;
+  color: var(--search-ph);
+  cursor: pointer;
+}

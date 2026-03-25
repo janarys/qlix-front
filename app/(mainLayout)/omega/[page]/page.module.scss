@@ -1,0 +1,24 @@
+.container {
+  display: flex;
+  gap: 34px;
+  margin-top: 1.125rem;
+}
+
+.avatarSection {
+  img {
+    width: 140px;
+    height: 140px;
+  }
+}
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-bottom: 80px;
+}
+
+.product {
+  max-width: 321px;
+  width: 100%;
+}

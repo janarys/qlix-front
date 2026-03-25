@@ -1,0 +1,15 @@
+#https://www.qlixmed.kz/
+#https://www.qlixmed.kz/sign
+#https://www.qlixmed.kz/catalog
+#https://www.qlixmed.kz/product
+#https://www.qlixmed.kz/seller
+#https://www.qlixmed.kz/cart
+#https://www.qlixmed.kz/partners
+#https://www.qlixmed.kz/faq
+#https://www.qlixmed.kz/about
+#https://www.qlixmed.kz/delivery
+#https://www.qlixmed.kz/orders
+#https://www.qlixmed.kz/profile
+#https://www.qlixmed.kz/profile/personal
+#https://www.qlixmed.kz/profile/payment
+#https://www.qlixmed.kz/profile/addresses

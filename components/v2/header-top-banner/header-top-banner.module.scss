@@ -1,0 +1,33 @@
+.root {
+    background-color: rgba(207, 225, 255, 0.3);
+
+    @media (width < 880px) {
+        display: none;
+    }
+}
+
+.position {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 0;
+}
+
+.col {
+    display: flex;
+    gap: 1.5rem;
+
+    a {
+        color: #808A9C;
+        font-weight: 500;
+        font-size: .875rem;
+
+        &:hover {
+            color: var(--accent-hover)
+        }
+    }
+}
+
+.active {
+    color: var(--accent) !important;
+}

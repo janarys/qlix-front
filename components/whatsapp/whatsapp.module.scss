@@ -1,0 +1,11 @@
+.root {
+  position: fixed;
+  right: 30px;
+  bottom: 30px;
+  z-index: 9999999;
+
+  @media (width < 1025px) {
+    bottom: 85px;
+    right: 15px;
+  }
+}

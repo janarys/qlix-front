@@ -1,0 +1,36 @@
+.root {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--dark);
+    font-weight: 500;
+    font-size: .875rem;
+    flex-shrink: 0;
+
+    @media (width < 880px) {
+        display: none;
+    }
+
+    &:hover {
+        color: var(--accent-hover)
+    }
+}
+
+.count {
+    align-items: center;
+    background: var(--red);
+    border-radius: 16px;
+    color: var(--light);
+    display: flex;
+    font-size: 9px;
+    justify-content: center;
+    min-height: 16px;
+    min-width: 16px;
+    padding: 3px;
+    position: absolute;
+    right: -8px;
+    top: -8px;
+    z-index: 1;
+}

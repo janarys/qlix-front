@@ -1,0 +1,48 @@
+.main_container {
+  margin: 0 auto;
+  padding: 0 var(--container-offset);
+  max-width: var(--container-width);
+  width: 100%;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+.uploadContainer {
+  .upload {
+    border: 1px solid #ececec;
+    padding: 6px;
+    padding-left: 28px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    button {
+      background-color: var(--accent);
+      padding: 12px 29px;
+      color: white;
+      border-radius: 3px;
+    }
+  }
+}
+
+.button {
+  background-color: var(--accent);
+  padding: 12px 29px;
+  color: white;
+  border-radius: 3px;
+}
+
+.tableWrapper {
+  margin-top: 20px;
+}

@@ -1,0 +1,17 @@
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: .75rem;
+}
+
+.title {
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: var(--dark);
+    text-align: center;
+}
+
+.tip {
+    font-size: .75rem;
+    color: rgba(231, 0, 0, 0.75);
+}

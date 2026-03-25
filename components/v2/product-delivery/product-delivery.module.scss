@@ -1,0 +1,45 @@
+.root {
+    background-color: #F6F7FA;
+    color: #5F5F5F;
+    border-radius: 4px;
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    gap: 8px;
+    position: relative;
+
+    &:hover {
+        .info {
+            visibility: visible;
+        }
+    }
+
+    .info {
+        visibility: hidden;
+        width: 100%;
+        background-color: rgba(0, 0, 0, 0.75);
+        backdrop-filter: blur(10px);
+        color: #fff;
+        border-radius: 6px;
+        padding: 20px;
+        padding-left: 30px;
+        font-size: 12px;
+        line-height: 20px;
+
+        /* Position the tooltip text - see examples below! */
+        position: absolute;
+        top: -130px;
+        z-index: 10;
+
+        @media (width < 480px) {
+            top: -190px;
+        }
+
+        &>li {
+            list-style-type: disc;
+        }
+    }
+
+}

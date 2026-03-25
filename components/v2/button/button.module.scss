@@ -1,0 +1,35 @@
+.root {
+    padding: .875rem;
+    border-radius: var(--border-radius);
+    font-weight: 500;
+}
+
+.default {
+    background-color: var(--accent);
+    color: var(--light);
+
+    &:hover {
+        background-color: var(--accent-hover);
+    }
+}
+
+.outlined {
+    background-color: var(--light);
+    color: var(--accent);
+    border: 1px solid var(--accent);
+
+    &:hover {
+        border-color: var(--accent-hover);
+        color: var(--accent-hover);
+    }
+}
+
+.ghost {
+    background-color: var(--light);
+    color: var(--accent);
+    padding: .175rem;
+
+    &:hover {
+        color: var(--accent-hover);
+    }
+}

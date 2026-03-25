@@ -1,0 +1,10 @@
+.selected a {
+    background-color: var(--accent);
+    color: var(--light) !important;
+}
+
+.disabled {
+    svg {
+        color: var(--gray) !important
+    }
+}

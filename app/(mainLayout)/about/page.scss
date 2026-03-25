@@ -1,0 +1,172 @@
+.about p {
+  font-size: 18px;
+}
+
+@media (max-width: 1025px) {
+  .about p {
+    font-size: 14px;
+  }
+}
+
+.blockquote {
+  .block {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    background: #f1f6ff;
+    border-radius: 12px;
+    padding: 8px 15px 32px;
+  }
+
+  .title {
+    font-weight: 500;
+    font-size: 128px;
+    letter-spacing: -0.05em;
+    font-family: var(--second-ff);
+    color: var(--accent);
+  }
+
+  .subtitle {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 160%;
+    text-align: center;
+  }
+
+  @media (max-width: 1025px) {
+    .block {
+      gap: 9px;
+    }
+
+    .title {
+      font-size: 64px;
+    }
+
+    .subtitle {
+      max-width: 210px;
+      font-size: 14px;
+    }
+  }
+}
+
+.text-block {
+  .block {
+    display: flex;
+    justify-content: space-between;
+    gap: 130px;
+    margin-bottom: 30px;
+  }
+
+  .first {
+    max-width: 430px;
+    width: 100%;
+  }
+
+  .sec {
+    width: 100%;
+  }
+
+  @media (max-width: 1025px) {
+    .block {
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    .first {
+      max-width: 100%;
+    }
+  }
+}
+
+.advantage {
+  .wrapper {
+    margin-bottom: 50px;
+  }
+
+  .title {
+    margin-bottom: 40px;
+  }
+
+  .block {
+    &_outer {
+      display: flex;
+      gap: 15px;
+      justify-content: space-between;
+    }
+
+    border-radius: 8px;
+    background: #f1f6ff;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+    padding: 35px 18px;
+
+    &_title {
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 145%;
+    }
+
+    &_text {
+      font-size: 14px !important;
+      line-height: 160%;
+    }
+  }
+
+  @media (max-width: 1025px) {
+    .title {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .block {
+      &_outer {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      max-width: 260px;
+      width: 100%;
+    }
+  }
+}
+
+.mission {
+  .block {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .text {
+    max-width: 680px;
+    width: 100%;
+  }
+
+  .btn {
+    padding: 20px 86px;
+  }
+
+  @media (max-width: 1025px) {
+    .block {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .text_first {
+      margin-bottom: 25px;
+    }
+
+    .text_sec {
+      margin-bottom: 16px;
+    }
+
+    .btn {
+      width: 100%;
+      max-width: 100%;
+    }
+  }
+}

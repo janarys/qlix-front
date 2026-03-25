@@ -1,0 +1,67 @@
+.root {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  li {
+
+    &:first-child,
+    &:last-child {
+      a {
+
+        &:hover {
+          svg {
+            color: var(--light);
+          }
+        }
+      }
+    }
+  }
+
+  a {
+    cursor: pointer;
+    color: var(--gray);
+    font-weight: 600;
+    border-radius: 50%;
+    height: 38px;
+    width: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+
+    &:hover {
+      background-color: var(--accent);
+      color: var(--light);
+    }
+  }
+
+}
+
+
+.next,
+.previous {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  svg {
+    color: var(--accent);
+    width: 14px;
+    height: 14px;
+  }
+}
+
+.previous {
+  svg {
+    transform: rotate(180deg);
+  }
+}

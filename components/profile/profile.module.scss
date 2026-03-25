@@ -1,0 +1,66 @@
+.row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+
+  span {
+    color: #5f5f5f;
+    font-size: 12px;
+    font-weight: 400;
+  }
+
+  p {
+    color: #000000;
+    font-size: 14px;
+    font-weight: 400;
+  }
+}
+
+.container {
+  h2 {
+    color: #000000;
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 24px;
+  }
+}
+
+.contentBlock {
+  display: flex;
+  gap: 80px;
+
+  @media (width < 1025px) {
+    gap: 16px;
+  }
+}
+
+.button {
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.button:disabled {
+  background: var(--el-dis-bg);
+  border-color: var(--el-dis-bg);
+  color: var(--el-dis-c);
+  pointer-events: none;
+}
+
+.cancel {
+  color: var(--red);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.controls {
+  display: flex;
+  gap: 20px;
+}
+
+.noBorder {
+  border: none !important;
+  padding: 0;
+  font-size: 13.333px;
+}

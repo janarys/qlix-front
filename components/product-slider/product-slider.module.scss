@@ -1,0 +1,45 @@
+.slider {
+  min-width: 0;
+  border-radius: 10px;
+  border: var(--block-b);
+  background: var(--light);
+  width: 534px;
+  height: 534px;
+  flex-shrink: 0;
+
+  @media (width < 1025px) {
+    width: calc(100vw - 30px);
+    height: calc(100vw + 20px);
+  }
+}
+
+.swiperSlide {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav {
+  position: static;
+}
+
+.prev,
+.next {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+}
+
+.prev {
+  left: 27px;
+  transform: translate(0, -50%) rotate(180deg) scale(0.8) !important;
+}
+
+.next {
+  right: 27px;
+  transform: translate(0, -50%) scale(0.8);
+}
+
+.outer {
+  position: relative;
+}

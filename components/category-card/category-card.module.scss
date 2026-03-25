@@ -1,0 +1,39 @@
+.root {
+    border: var(--border);
+    border-radius: var(--border-radius);
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    @media (width < 1182px) {
+        padding: 1rem;
+    }
+
+
+    &:hover {
+        border: 1px solid var(--accent);
+
+        h5 {
+            color: var(--accent)
+        }
+    }
+}
+
+.title {
+    font-weight: 400;
+    font-size: 1rem;
+    color: var(--dark);
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.image {
+    position: relative;
+    max-width: 210px;
+    width: 100%;
+    max-height: 184px;
+    min-height: 155px;
+    height: 100%;
+}

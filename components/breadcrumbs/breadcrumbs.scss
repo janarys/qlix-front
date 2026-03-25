@@ -1,0 +1,51 @@
+.crumbs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+
+  @media (width < 1025px) {
+    gap: 10px;
+  }
+
+  .item {
+    display: flex;
+    gap: 10px;
+    margin-right: 10px;
+
+    &-hidden {
+      display: none;
+    }
+
+    &-pointless {
+      pointer-events: none;
+    }
+
+    &:not(:last-child) {
+      &:after {
+        content: '/';
+        color: var(--light-gray);
+      }
+    }
+
+    &:last-child {
+      .crumbs__link {
+        color: var(--search-ph);
+      }
+    }
+  }
+
+  &__link {
+    font-weight: 400;
+  }
+}
+
+@media (max-width: 1025px) {
+  .crumbs {
+    padding-top: 15px;
+
+    &__link {
+      font-size: 12px;
+    }
+  }
+}

@@ -1,0 +1,18 @@
+.root {
+    border: var(--border);
+    border-radius: var(--border-radius);
+    padding: 3.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: .75rem;
+    max-width: 480px;
+    width: 100%;
+    background-color: var(--light);
+    margin: .75rem;
+    position: relative;
+}
+
+.center {
+    margin: 0 auto;
+    margin-bottom: 1rem;
+}

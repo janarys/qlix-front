@@ -1,0 +1,55 @@
+.avatar {
+  width: 140px;
+  height: 140px;
+}
+
+.beSeller {
+  background: var(--accent);
+  color: var(--light);
+  font-weight: 500;
+  border-radius: 71px;
+  font-size: 14px;
+  padding: 8px 20px;
+}
+
+.exit {
+  color: var(--red);
+  align-items: center;
+  cursor: pointer;
+  display: inline-flex;
+  font-size: 14px;
+  font-weight: 500;
+  justify-content: center;
+  transition:
+    color 0.15s linear,
+    background 0.15s linear,
+    border-color 0.15s linear;
+}
+
+.aside {
+  gap: 24px;
+  display: flex;
+  flex-direction: column;
+
+  p {
+    font-size: 14px;
+    margin-bottom: 14px;
+    font-weight: 500;
+  }
+}
+
+.container {
+  display: flex;
+  gap: 60px;
+  margin-top: 20px;
+
+  @media (width < 1025px) {
+    flex-direction: column;
+  }
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}

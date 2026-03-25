@@ -1,0 +1,184 @@
+// This is your Prisma schema file for local development,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+    provider = "prisma-client-js"
+}
+
+datasource db {
+    provider = "sqlite"
+    url      = env("DATABASE_URL")
+}
+
+model User {
+    id          Int      @id @default(autoincrement())
+    email       String   @unique
+    phone       String?
+    password    String
+    firstName   String?  @map("first_name")
+    lastName    String?  @map("last_name")
+    companyName String?  @map("company_name")
+    legalId     String?  @map("legal_id")
+    address     String?
+    isVip       Int      @default(0) @map("is_vip")
+    createdAt   DateTime @default(now()) @map("created_at")
+    updatedAt   DateTime @updatedAt @map("updated_at")
+
+    roles      UserRole[]
+    products   Product[]
+    orders     Order[]
+    sellerInfo SellerInfo?
+
+    @@map("users")
+}
+
+model Role {
+    id        Int      @id @default(autoincrement())
+    name      String   @unique
+    createdAt DateTime @default(now()) @map("created_at")
+
+    users UserRole[]
+
+    @@map("roles")
+}
+
+model UserRole {
+    id     Int @id @default(autoincrement())
+    userId Int @map("user_id")
+    roleId Int @map("role_id")
+
+    user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+    role Role @relation(fields: [roleId], references: [id])
+
+    @@unique([userId, roleId])
+    @@map("user_roles")
+}
+
+model Category {
+    id             Int      @id @default(autoincrement())
+    categoryName   String   @map("category_name")
+    slug           String   @unique
+    description    String?
+    seoTitle       String?  @map("seo_title")
+    seoDescription String?  @map("seo_description")
+    seoKeywords    String?  @map("seo_keywords")
+    imagePath      String?  @map("image_path")
+    imageAlt       String?  @map("image_alt")
+    imageTitle     String?  @map("image_title")
+    parentId       Int?     @map("parent_id")
+    createdAt      DateTime @default(now()) @map("created_at")
+    updatedAt      DateTime @updatedAt @map("updated_at")
+
+    parent   Category?  @relation("CategoryHierarchy", fields: [parentId], references: [id])
+    children Category[] @relation("CategoryHierarchy")
+    products Product[]
+
+    @@map("categories")
+}
+
+model Product {
+    id              Int      @id @default(autoincrement())
+    productName     String   @map("product_name")
+    slug            String   @unique
+    description     String?
+    fullDescription String?  @map("full_description")
+    price           Float?
+    sku             String?
+    status          Int      @default(1)
+    reviewCount     Int      @default(0) @map("review_count")
+    views           Int      @default(0)
+    rating          Float    @default(0)
+    seoTitle        String?  @map("seo_title")
+    seoDescription  String?  @map("seo_description")
+    seoKeywords     String?  @map("seo_keywords")
+    userId          Int      @map("user_id")
+    categoryId      Int      @map("category_id")
+    createdAt       DateTime @default(now()) @map("created_at")
+    updatedAt       DateTime @updatedAt @map("updated_at")
+
+    user       User           @relation(fields: [userId], references: [id])
+    category   Category       @relation(fields: [categoryId], references: [id])
+    images     ProductImage[]
+    orderItems OrderItem[]
+
+    @@map("products")
+}
+
+model ProductImage {
+    id        Int     @id @default(autoincrement())
+    path      String
+    uuid      String?
+    isMain    Int     @default(0) @map("is_main")
+    productId Int     @map("product_id")
+
+    product Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+    @@map("product_images")
+}
+
+model SellerInfo {
+    id          Int     @id @default(autoincrement())
+    userId      Int     @unique @map("user_id")
+    companyName String  @map("company_name")
+    description String?
+    rating      Float   @default(0)
+    isVerified  Int     @default(0) @map("is_verified")
+
+    user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+    @@map("seller_info")
+}
+
+model Order {
+    id           Int      @id @default(autoincrement())
+    userId       Int      @map("user_id")
+    status       String   @default("pending")
+    totalAmount  Float    @map("total_amount")
+    deliveryType String?  @map("delivery_type")
+    cityCode     String?  @map("city_code")
+    address      String?
+    phone        String?
+    notes        String?
+    createdAt    DateTime @default(now()) @map("created_at")
+    updatedAt    DateTime @updatedAt @map("updated_at")
+
+    user       User        @relation(fields: [userId], references: [id])
+    orderItems OrderItem[]
+
+    @@map("orders")
+}
+
+model OrderItem {
+    id        Int   @id @default(autoincrement())
+    orderId   Int   @map("order_id")
+    productId Int   @map("product_id")
+    quantity  Int
+    price     Float
+
+    order   Order   @relation(fields: [orderId], references: [id], onDelete: Cascade)
+    product Product @relation(fields: [productId], references: [id])
+
+    @@map("order_items")
+}
+
+model City {
+    id        Int      @id @default(autoincrement())
+    name      String
+    code      String   @unique
+    region    String?
+    createdAt DateTime @default(now()) @map("created_at")
+
+    @@map("cities")
+}
+
+model DeliveryTariff {
+    id             Int      @id @default(autoincrement())
+    deliveryMethod String   @map("delivery_method")
+    sellerId       Int      @map("seller_id")
+    cityCode       String   @map("city_code")
+    weight         Float
+    price          Float
+    createdAt      DateTime @default(now()) @map("created_at")
+
+    @@map("delivery_tariffs")
+}

@@ -1,0 +1,26 @@
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: .75rem;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: .75rem;
+}
+
+.line {
+    background-color: rgba(0, 0, 0, 0.4);
+    height: 1px;
+    width: 4.375rem;
+}
+
+.forgot {
+    display: flex;
+    justify-content: center;
+    color: var(--accent);
+    margin-top: .75rem;
+}

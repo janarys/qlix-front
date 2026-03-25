@@ -1,0 +1,23 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+
+    & input {
+        width: 100%;
+    }
+}
+
+.list {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.item {
+    cursor: pointer;
+
+    &:hover {
+        font-weight: 500;
+    }
+}

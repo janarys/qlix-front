@@ -1,0 +1,35 @@
+.container {
+  border: var(--border);
+  border-radius: var(--border-radius);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  background-color: #F6F6F6;
+  padding: 1rem 2rem;
+  border-top-left-radius: var(--border-radius);
+  border-top-right-radius: var(--border-radius);
+}
+
+.content {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+}
+
+.image {
+  position: relative;
+  width: 100px;
+  height: 100px;
+
+  & img {
+    border-radius: var(--border-radius);
+  }
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}

@@ -1,0 +1,8 @@
+export function Home(props: any) {
+    return (
+        <svg xmlns="http://www.w3.org/2000/svg" stroke="currentColor" width="19" height="19" viewBox="0 0 19 19" fill="none" {...props}>
+            <path d="M2.375 7.12467L9.5 1.58301L16.625 7.12467V15.833C16.625 16.2529 16.4582 16.6557 16.1613 16.9526C15.8643 17.2495 15.4616 17.4163 15.0417 17.4163H3.95833C3.53841 17.4163 3.13568 17.2495 2.83875 16.9526C2.54181 16.6557 2.375 16.2529 2.375 15.833V7.12467Z" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round" />
+            <path d="M7.125 17.4167V9.5H11.875V17.4167" strokeWidth="1.25" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+    )
+}

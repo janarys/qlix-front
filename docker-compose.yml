@@ -1,0 +1,35 @@
+version: '3.5'
+
+services:
+  nextjs:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: docker-next
+    ports:
+      - 3000:3000
+    volumes:
+      - ./certbot/www/:/var/www/certbot/:rw
+      - ./certbot/conf/:/etc/nginx/ssl/:ro
+      - ./certbot/conf/:/etc/letsencrypt/:rw
+      - ./certbot/:/etc/nginx/certs/:ro
+  nginx:
+    build: ./nginx
+    ports:
+      - 80:80
+      - 443:443
+    volumes:
+      - ./certbot/www/:/var/www/certbot/:rw
+      - ./certbot/conf/:/etc/nginx/ssl/:ro
+      - ./certbot/:/etc/nginx/certs/:ro
+      - ./certbot/conf/:/etc/letsencrypt/:rw
+      - ./nginx/conf/:/etc/nginx/conf.d/:ro
+  certbot:
+    image: certbot/certbot
+    container_name: certbot
+    command: certonly --webroot --webroot-path=/var/www/certbot/ --email zhanarysdev@gmail.com --agree-tos --no-eff-email --force-renewal -d qlixmed.kz -d www.qlixmed.kz
+    volumes:
+      - ./certbot/www/:/var/www/certbot/:rw
+      - ./certbot/conf/:/etc/letsencrypt/:rw
+      - ./certbot/conf/:/etc/nginx/ssl/:ro
+      - ./certbot/:/etc/nginx/certs/:ro

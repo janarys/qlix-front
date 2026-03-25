@@ -1,0 +1,44 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0 auto;
+  padding: 0 var(--container-offset);
+  max-width: var(--container-width);
+  width: 100%;
+
+  h1 {
+    font-size: 24px;
+    font-weight: 500;
+    color: black;
+  }
+
+  p {
+    font-size: 16px;
+    color: #5f5f5f;
+    line-height: 22px;
+    max-width: 497px;
+  }
+}
+
+.button {
+  background-color: var(--accent);
+  color: white;
+}
+
+.wrapper {
+  display: flex;
+  gap: 16px;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  flex-shrink: 0;
+}
+
+.aside {
+  @media (width < 480px) {
+    display: none;
+  }
+}

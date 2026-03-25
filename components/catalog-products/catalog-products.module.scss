@@ -1,0 +1,15 @@
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.93rem;
+  margin: 3.125rem 0;
+
+  @media (width < 750px) {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.85rem;
+  }
+}
+
+.description {
+  margin-top: 2rem;
+}

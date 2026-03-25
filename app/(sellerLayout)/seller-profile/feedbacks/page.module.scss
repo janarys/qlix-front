@@ -1,0 +1,47 @@
+.noData {
+  width: 400px;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+
+  h2 {
+    font-size: 30px;
+    color: black;
+  }
+
+  @media (width < 1025px) {
+    width: auto;
+  }
+
+  a {
+    width: 168px;
+    align-self: center;
+    flex-shrink: 0;
+    flex-grow: 0;
+  }
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+
+.upload {
+  background-color: var(--accent);
+  color: white;
+  padding: 16px 30px 16px 30px;
+  border-radius: 8px;
+  width: 182px !important;
+  flex-shrink: 0;
+}
+
+.button {
+  background-color: var(--accent);
+  color: white;
+  padding: 16px 30px 16px 30px;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
